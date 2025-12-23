@@ -1,0 +1,99 @@
+{
+  "project_info": {
+    "project_number": "127464967751",
+    "firebase_url": "https://express-voyages-default-rtdb.firebaseio.com",
+    "project_id": "express-voyages",
+    "storage_bucket": "express-voyages.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127464967751:android:9bb9732b6c81bb1e942b62",
+        "android_client_info": {
+          "package_name": "com.goride.taxicity"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "127464967751-rdormofm7ffesf0etf4jd2cv917iaqsr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.goride.taxicity",
+            "certificate_hash": "efd2c4588861aa6a7ee767ecc5488b1d0ade13a5"
+          }
+        },
+        {
+          "client_id": "127464967751-i8oq0hm5qvehu6bqhuupma3nuj2aa9iq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "127464967751-812qj8777j35siqvkt02458kifkfvff6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "127464967751-e8rtfiu3bhjmqn69sd6i65aiu7m54n0o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.goride.taxicity"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127464967751:android:6179b540752365b4942b62",
+        "android_client_info": {
+          "package_name": "com.goride.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "127464967751-c7ndr6c6g2b7t6h6p7udni83430chupb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.goride.driver",
+            "certificate_hash": "efd2c4588861aa6a7ee767ecc5488b1d0ade13a5"
+          }
+        },
+        {
+          "client_id": "127464967751-i8oq0hm5qvehu6bqhuupma3nuj2aa9iq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "127464967751-812qj8777j35siqvkt02458kifkfvff6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "127464967751-e8rtfiu3bhjmqn69sd6i65aiu7m54n0o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.goride.taxicity"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

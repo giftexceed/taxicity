@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>127464967751-q6cs19fnu7gtvee5iamc4i4239m90af2.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.127464967751-q6cs19fnu7gtvee5iamc4i4239m90af2</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>127464967751-c7ndr6c6g2b7t6h6p7udni83430chupb.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string></string>
+	<key>GCM_SENDER_ID</key>
+	<string>127464967751</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.cruooze.taxicity</string>
+	<key>PROJECT_ID</key>
+	<string>express-voyages</string>
+	<key>STORAGE_BUCKET</key>
+	<string>express-voyages.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:127464967751:ios:dae83f1cc246e3d8942b62</string>
+	<key>DATABASE_URL</key>
+	<string>https://express-voyages-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
